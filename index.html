@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BI Technology | Custom Software, AI Solutions and Enterprise Platforms</title>
+  <meta name="description" content="BI Technology is a Saudi technology company building custom software, AI-powered platforms, SaaS products, ERP systems, mobile applications and intelligent business automation.">
+  <meta name="keywords" content="BI Technology, B-IT, Saudi technology company, custom software, AI, ERP, SaaS, Riyadh">
+  <link rel="canonical" href="https://b-it.com.sa/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="BI Technology | Custom Software, AI Solutions and Enterprise Platforms">
+  <meta property="og:description" content="BI Technology is a Saudi technology company building custom software, AI-powered platforms, SaaS products, ERP systems, mobile applications and intelligent business automation.">
+  <meta property="og:image" content="assets/images/b-it-logo.png">
+  <meta property="og:site_name" content="BI Technology">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="BI Technology | Custom Software, AI Solutions and Enterprise Platforms">
+  <meta name="twitter:description" content="BI Technology is a Saudi technology company building custom software, AI-powered platforms, SaaS products, ERP systems, mobile applications and intelligent business automation.">
+  <meta name="twitter:image" content="assets/images/b-it-logo.png">
+  <link rel="alternate" hreflang="ar" href="https://b-it.com.sa/ar/">
+  <link rel="alternate" hreflang="en" href="https://b-it.com.sa/">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Organization","name":"BI Technology","alternateName":"B-IT","url":"https://b-it.com.sa/","logo":"assets/images/b-it-logo.png","foundingDate":"2025","founders":[{"@type":"Person","name":"Faisal Mohammed","jobTitle":"Founder and COO"},{"@type":"Person","name":"Mezanur Maruf","jobTitle":"Co-Founder and CTO"}],"address":{"@type":"PostalAddress","addressLocality":"Riyadh","addressCountry":"SA"},"description":"BI Technology is a Saudi technology company building custom software, AI-powered platforms, SaaS products, enterprise systems, mobile applications and intelligent business automation.","numberOfEmployees":{"@type":"QuantitativeValue","value":17}}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" type="image/png" href="assets/images/b-it-logo.png">
+</head>
+<body>
+
+<div class="orb orb-1" aria-hidden="true"></div>
+<div class="orb orb-2" aria-hidden="true"></div>
+<div class="orb orb-3" aria-hidden="true"></div>
+<canvas id="bgCanvas" aria-hidden="true"></canvas>
+
+<!-- ═══════════ NAVIGATION ═══════════ -->
+<nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="#home" class="nav-logo" aria-label="BI Technology Home">
+      <img src="assets/images/b-it-logo.png" alt="BI Technology Logo">
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="#home" data-i18n="nav_home" data-section="home">Home</a>
+      <a href="#story" data-i18n="nav_story" data-section="story">Our Story</a>
+      <a href="#services" data-i18n="nav_services" data-section="services">Services</a>
+      <a href="#products" data-i18n="nav_products" data-section="products">Products</a>
+      <a href="#projects" data-i18n="nav_projects" data-section="projects">Projects</a>
+      <a href="#technology" data-i18n="nav_technology" data-section="technology">Technology</a>
+      <a href="#leadership" data-i18n="nav_leadership" data-section="leadership">Leadership</a>
+      <a href="#growth" data-i18n="nav_growth" data-section="growth">Growth</a>
+      <a href="#partners" data-i18n="nav_partners" data-section="partners">Partners</a>
+      <a href="#vision2030" data-i18n="nav_vision" data-section="vision2030">Vision 2030</a>
+    </div>
+    <div class="nav-actions">
+      <button class="lang-switch" id="langSwitch" aria-label="Switch language">
+        <span class="lang-active" id="langEn">EN</span>
+        <span class="sep">|</span>
+        <span id="langAr">العربية</span>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle mobile menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Mobile navigation">
+  <a href="#home" data-i18n="nav_home" data-section="home">Home</a>
+  <a href="#story" data-i18n="nav_story" data-section="story">Our Story</a>
+  <a href="#services" data-i18n="nav_services" data-section="services">Services</a>
+  <a href="#products" data-i18n="nav_products" data-section="products">Products</a>
+  <a href="#projects" data-i18n="nav_projects" data-section="projects">Projects</a>
+  <a href="#technology" data-i18n="nav_technology" data-section="technology">Technology</a>
+  <a href="#leadership" data-i18n="nav_leadership" data-section="leadership">Leadership</a>
+  <a href="#growth" data-i18n="nav_growth" data-section="growth">Growth</a>
+  <a href="#partners" data-i18n="nav_partners" data-section="partners">Partners</a>
+  <a href="#vision2030" data-i18n="nav_vision" data-section="vision2030">Vision 2030</a>
+  <button class="lang-switch" aria-label="Switch language">
+    <span class="lang-active">EN</span><span class="sep">|</span><span>العربية</span>
+  </button>
+</div>
+
+<!-- ═══════════ HERO ═══════════ -->
+<section class="hero" id="home">
+  <div class="hero-graphic" aria-hidden="true">
+    <div class="hero-ring hero-ring-1"></div>
+    <div class="hero-ring hero-ring-2"></div>
+    <div class="hero-ring hero-ring-3"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-badge-row reveal">
+      <span class="hero-badge" data-i18n="hero_badge1">Founded in Riyadh</span>
+      <span class="hero-badge" data-i18n="hero_badge2">Operating across 3 countries</span>
+      <span class="hero-badge" data-i18n="hero_badge3">100% internal development team</span>
+      <span class="hero-badge" data-i18n="hero_badge4">AI-powered custom solutions</span>
+    </div>
+    <h1 class="hero-title reveal reveal-delay-1">
+      <span data-i18n="hero_title1">Building Saudi Arabia&rsquo;s</span><br>
+      <span data-i18n="hero_title_highlight" style="color:var(--brand-primary-light)">Intelligent Digital Future</span>
+    </h1>
+    <p class="hero-desc reveal reveal-delay-2" data-i18n="hero_desc">BI Technology is a Saudi technology company building custom software, AI-powered platforms, SaaS products, enterprise systems, mobile applications, and intelligent automation solutions for ambitious organizations.</p>
+    <div class="btn-group reveal reveal-delay-3">
+      <a href="#capabilities" class="btn btn-primary" data-i18n="hero_btn1">Explore Our Capabilities</a>
+      <a href="#products" class="btn btn-outline" data-i18n="hero_btn2">Discover Our Products</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ STATISTICS ═══════════ -->
+<section class="section-dark" id="stats">
+  <div class="section-inner">
+    <div class="text-center reveal">
+      <span class="section-label" data-i18n="stats_title">Company at a Glance</span>
+    </div>
+    <div class="stats-grid">
+      <div class="glass-card-sm stat-card reveal reveal-delay-1"><div class="stat-icon"><i class="fa-solid fa-users"></i></div><div class="stat-number" data-count="17">0</div><div class="stat-label" data-i18n="stat1_label">Team Members</div></div>
+      <div class="glass-card-sm stat-card reveal reveal-delay-1"><div class="stat-icon"><i class="fa-solid fa-diagram-project"></i></div><div class="stat-number" data-count="22">0</div><div class="stat-label" data-i18n="stat2_label">Completed Projects</div></div>
+      <div class="glass-card-sm stat-card reveal reveal-delay-2"><div class="stat-icon"><i class="fa-solid fa-handshake"></i></div><div class="stat-number" data-count="12" data-suffix="+">0</div><div class="stat-label" data-i18n="stat3_label">Active Clients</div></div>
+      <div class="glass-card-sm stat-card reveal reveal-delay-2"><div class="stat-icon"><i class="fa-solid fa-building"></i></div><div class="stat-number" data-count="35" data-suffix="+">0</div><div class="stat-label" data-i18n="stat4_label">Clients Served</div></div>
+      <div class="glass-card-sm stat-card reveal reveal-delay-3"><div class="stat-icon"><i class="fa-solid fa-industry"></i></div><div class="stat-number" data-count="10" data-suffix="+">0</div><div class="stat-label" data-i18n="stat5_label">Industries Served</div></div>
+      <div class="glass-card-sm stat-card reveal reveal-delay-3"><div class="stat-icon"><i class="fa-solid fa-globe"></i></div><div class="stat-number" data-count="3">0</div><div class="stat-label" data-i18n="stat6_label">Countries of Operation</div></div>
+      <div class="glass-card-sm stat-card reveal reveal-delay-4"><div class="stat-icon"><i class="fa-solid fa-chart-line"></i></div><div class="stat-number" data-count="140" data-suffix="%">0</div><div class="stat-label" data-i18n="stat7_label">Business Growth</div></div>
+      <div class="glass-card-sm stat-card reveal reveal-delay-4"><div class="stat-icon"><i class="fa-solid fa-star"></i></div><div class="stat-number" style="font-size:1.8rem">5/5</div><div class="stat-label" data-i18n="stat8_label">Client Satisfaction</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ OUR STORY ═══════════ -->
+<section class="section-navy" id="story">
+  <div class="section-inner">
+    <div class="reveal" style="max-width:800px">
+      <span class="section-label" data-i18n="story_label">Our Story</span>
+      <h2 class="section-title" data-i18n="story_title">From a Four-Person Team to an AI-Driven Technology Company</h2>
+      <p data-i18n="story_p1" style="color:var(--text-light);margin-bottom:16px;line-height:1.75">BI Technology was founded in Riyadh in 2025 by Faisal Mohammed and Mezanur Maruf after identifying the growing demand for high-quality technology services in Saudi Arabia.</p>
+      <p data-i18n="story_p2" style="color:var(--text-light);margin-bottom:16px;line-height:1.75">The company began with a four-person team focused on website development, digital marketing, and search engine optimization. Its first major client was Madar Al Khair, and its first significant technology project was the Slaughterhouse Automation System.</p>
+      <p data-i18n="story_p3" style="color:var(--text-light);margin-bottom:16px;line-height:1.75">As demand grew, BI Technology expanded its internal team, gained repeat clients, and transformed its business focus from marketing services into custom software development, artificial intelligence, SaaS platforms, enterprise systems, and intelligent operational automation.</p>
+      <p data-i18n="story_p4" style="color:var(--text-light);margin-bottom:16px;line-height:1.75">Today, BI Technology develops its solutions entirely through its internal team, allowing the company to maintain quality, transparency, speed, security, and direct accountability throughout every project.</p>
+    </div>
+    <div class="timeline reveal" style="margin-top:48px;max-width:800px">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-year" data-i18n="timeline_year1">2025</div>
+        <ul class="timeline-list">
+          <li data-i18n="tl1_1">Founded in Riyadh</li>
+          <li data-i18n="tl1_2">Four-person founding team</li>
+          <li data-i18n="tl1_3">Started with websites, SEO, and digital marketing</li>
+          <li data-i18n="tl1_4">First major client: Madar Al Khair</li>
+          <li data-i18n="tl1_5">First flagship project: Slaughterhouse Automation</li>
+        </ul>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-year" data-i18n="timeline_year2">2026</div>
+        <ul class="timeline-list">
+          <li data-i18n="tl2_1">Expanded to 17 team members</li>
+          <li data-i18n="tl2_2">22 completed projects</li>
+          <li data-i18n="tl2_3">35+ clients served</li>
+          <li data-i18n="tl2_4">Shifted toward AI-powered custom software</li>
+          <li data-i18n="tl2_5">Expanded international operations</li>
+          <li data-i18n="tl2_6">Recorded 140% growth</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ MISSION / VISION / VALUES ═══════════ -->
+<section class="section-dark" id="mission">
+  <div class="section-inner">
+    <div class="mv-grid reveal">
+      <div class="glass-card mv-card">
+        <div class="mv-icon"><i class="fa-solid fa-bullseye"></i></div>
+        <h3 class="mv-title" data-i18n="mission_title">Our Mission</h3>
+        <p class="mv-text" data-i18n="mission_text">To empower organizations with secure, intelligent, and customized technology solutions that improve operations, accelerate sustainable growth, and create measurable long-term business value.</p>
+      </div>
+      <div class="glass-card mv-card">
+        <div class="mv-icon"><i class="fa-solid fa-eye"></i></div>
+        <h3 class="mv-title" data-i18n="vision_title">Our Vision</h3>
+        <p class="mv-text" data-i18n="vision_text">To become Saudi Arabia's number-one technology company and a trusted regional and international leader in custom software, SaaS products, enterprise platforms, and artificial intelligence solutions.</p>
+      </div>
+    </div>
+    <div class="text-center reveal">
+      <h3 style="font-size:1.3rem;font-weight:700;margin-bottom:24px;color:var(--brand-primary-light)" data-i18n="values_title">Our Values</h3>
+    </div>
+    <div class="values-grid reveal" data-reveal-stagger>
+      <div class="glass-card-sm value-card reveal"><div class="v-icon"><i class="fa-solid fa-gem"></i></div><div class="v-label" data-i18n="val1">Quality Without Compromise</div></div>
+      <div class="glass-card-sm value-card reveal"><div class="v-icon"><i class="fa-solid fa-bolt"></i></div><div class="v-label" data-i18n="val2">Speed with Discipline</div></div>
+      <div class="glass-card-sm value-card reveal"><div class="v-icon"><i class="fa-solid fa-magnifying-glass"></i></div><div class="v-label" data-i18n="val3">Complete Transparency</div></div>
+      <div class="glass-card-sm value-card reveal"><div class="v-icon"><i class="fa-solid fa-lightbulb"></i></div><div class="v-label" data-i18n="val4">Client-Centered Innovation</div></div>
+      <div class="glass-card-sm value-card reveal"><div class="v-icon"><i class="fa-solid fa-shield-halved"></i></div><div class="v-label" data-i18n="val5">Internal Ownership</div></div>
+      <div class="glass-card-sm value-card reveal"><div class="v-icon"><i class="fa-solid fa-lock"></i></div><div class="v-label" data-i18n="val6">Security and Reliability</div></div>
+      <div class="glass-card-sm value-card reveal"><div class="v-icon"><i class="fa-solid fa-arrows-spin"></i></div><div class="v-label" data-i18n="val7">Continuous Improvement</div></div>
+      <div class="glass-card-sm value-card reveal"><div class="v-icon"><i class="fa-solid fa-chart-pie"></i></div><div class="v-label" data-i18n="val8">Measurable Business Impact</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ SERVICES ═══════════ -->
+<section class="section-navy" id="services">
+  <div class="section-inner">
+    <div class="text-center reveal">
+      <span class="section-label" data-i18n="services_label">What We Do</span>
+      <h2 class="section-title" data-i18n="services_title">Custom Software and AI-Driven Business Solutions</h2>
+    </div>
+    <div class="services-grid" data-reveal-stagger>
+      <div class="glass-card service-card reveal"><div class="service-icon"><i class="fa-solid fa-code"></i></div><h3 data-i18n="srv1_title">Custom Software Development</h3><p data-i18n="srv1_desc">Tailored systems built around the actual workflows, challenges, and goals of each organization.</p></div>
+      <div class="glass-card service-card reveal"><div class="service-icon"><i class="fa-solid fa-brain"></i></div><h3 data-i18n="srv2_title">Artificial Intelligence Solutions</h3><p data-i18n="srv2_desc">Custom AI platforms, intelligent assistants, predictive systems, computer vision, automated analysis, and business recommendations.</p></div>
+      <div class="glass-card service-card reveal"><div class="service-icon"><i class="fa-solid fa-cloud"></i></div><h3 data-i18n="srv3_title">SaaS Product Development</h3><p data-i18n="srv3_desc">Secure and scalable cloud products designed for subscription-based growth and multi-tenant operations.</p></div>
+      <div class="glass-card service-card reveal"><div class="service-icon"><i class="fa-solid fa-server"></i></div><h3 data-i18n="srv4_title">ERP and Enterprise Platforms</h3><p data-i18n="srv4_desc">Integrated platforms connecting finance, sales, HR, inventory, operations, reporting, and management.</p></div>
+      <div class="glass-card service-card reveal"><div class="service-icon"><i class="fa-solid fa-mobile-screen"></i></div><h3 data-i18n="srv5_title">Web and Mobile Applications</h3><p data-i18n="srv5_desc">High-performance websites, portals, dashboards, and mobile apps for iOS and Android.</p></div>
+      <div class="glass-card service-card reveal"><div class="service-icon"><i class="fa-solid fa-gears"></i></div><h3 data-i18n="srv6_title">Workflow Automation</h3><p data-i18n="srv6_desc">Transforming manual and fragmented processes into connected, automated, and measurable digital workflows.</p></div>
+      <div class="glass-card service-card reveal"><div class="service-icon"><i class="fa-solid fa-camera-retro"></i></div><h3 data-i18n="srv7_title">Computer Vision and AI Cameras</h3><p data-i18n="srv7_desc">Camera-based attendance, theft detection, operational monitoring, behavior analysis, and intelligent alerts.</p></div>
+      <div class="glass-card service-card reveal"><div class="service-icon"><i class="fa-solid fa-network-wired"></i></div><h3 data-i18n="srv8_title">IT Infrastructure</h3><p data-i18n="srv8_desc">Hardware, POS solutions, networking, CCTV, servers, cloud deployment, and managed infrastructure.</p></div>
+      <div class="glass-card service-card reveal"><div class="service-icon"><i class="fa-solid fa-shield-virus"></i></div><h3 data-i18n="srv9_title">Cybersecurity Through Strategic Partners</h3><p data-i18n="srv9_desc">Specialized cybersecurity services delivered through trusted strategic technology partners.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ WHY B-IT ═══════════ -->
+<section class="section-dark" id="capabilities">
+  <div class="section-inner">
+    <div class="text-center reveal">
+      <span class="section-label" data-i18n="why_label">Why Choose B-IT</span>
+      <h2 class="section-title" data-i18n="why_title">Why Organizations Choose B-IT</h2>
+    </div>
+    <div class="advantages-grid" data-reveal-stagger>
+      <div class="glass-card adv-card reveal"><div class="adv-number">01</div><h3 data-i18n="why1_title">Competitive Budget</h3><p data-i18n="why1_desc">Enterprise-quality solutions structured around practical and competitive commercial models.</p></div>
+      <div class="glass-card adv-card reveal"><div class="adv-number">02</div><h3 data-i18n="why2_title">High Quality</h3><p data-i18n="why2_desc">Strong technical architecture, professional UI/UX, structured testing, and reliable delivery standards.</p></div>
+      <div class="glass-card adv-card reveal"><div class="adv-number">03</div><h3 data-i18n="why3_title">Faster Delivery</h3><p data-i18n="why3_desc">An internal multidisciplinary team enables faster decisions, implementation, and project execution.</p></div>
+      <div class="glass-card adv-card reveal"><div class="adv-number">04</div><h3 data-i18n="why4_title">Complete Transparency</h3><p data-i18n="why4_desc">Clear scope, visible progress, direct communication, and honest reporting throughout the project.</p></div>
+      <div class="glass-card adv-card reveal"><div class="adv-number">05</div><h3 data-i18n="why5_title">100% Internal Development</h3><p data-i18n="why5_desc">Every core solution is built by BI Technology's internal team without outsourcing project ownership.</p></div>
+      <div class="glass-card adv-card reveal"><div class="adv-number">06</div><h3 data-i18n="why6_title">Business-First Approach</h3><p data-i18n="why6_desc">Technology decisions are based on operational value, measurable outcomes, and long-term scalability.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ PRODUCTS ═══════════ -->
+<section class="section-navy" id="products">
+  <div class="section-inner">
+    <div class="text-center reveal">
+      <span class="section-label" data-i18n="products_label">Our Products</span>
+      <h2 class="section-title" data-i18n="products_title">Proprietary Technology Platforms</h2>
+    </div>
+    <div class="products-grid" data-reveal-stagger>
+      <div class="glass-card product-card reveal"><span class="product-badge" data-i18n="prod1_cat">AI-Powered Enterprise Resource Planning</span><h3>BITEX</h3><p data-i18n="prod1_desc">BITEX is BI Technology's proprietary enterprise platform connecting accounting, finance, sales, procurement, inventory, warehouses, HR, payroll, projects, assets, manufacturing, CRM, quality, reporting, and intelligent business recommendations in one scalable ecosystem.</p></div>
+      <div class="glass-card product-card reveal"><span class="product-badge" data-i18n="prod2_cat">AI-Powered CRM and Business Operations</span><h3>SEER</h3><p data-i18n="prod2_desc">SEER connects customer relationships, sales pipelines, quotations, contracts, invoicing, collections, finance, tasks, projects, HR, WhatsApp communications, and AI-guided business actions.</p></div>
+      <div class="glass-card product-card reveal"><span class="product-badge" data-i18n="prod3_cat">School Management and Education ERP</span><h3>eSchooly</h3><p data-i18n="prod3_desc">A complete digital ecosystem for school administration, students, teachers, academics, fees, HR, payroll, communication, transportation, libraries, examinations, and reporting.</p></div>
+      <div class="glass-card product-card reveal"><span class="product-badge" data-i18n="prod4_cat">Hotel Management System</span><h3>Skanny Pro</h3><p data-i18n="prod4_desc">An integrated hotel platform for reservations, rooms, pricing, check-in, check-out, housekeeping, guests, employees, reporting, and online bookings.</p></div>
+    </div>
+    <div class="products-secondary" data-reveal-stagger>
+      <div class="glass-card product-card reveal"><span class="product-badge secondary" data-i18n="prod5_cat">POS and Business Management</span><h3>HisabOne</h3><p data-i18n="prod5_desc">A streamlined point-of-sale and business management solution supporting daily sales, transactions, inventory, and operational reporting.</p></div>
+      <div class="glass-card product-card reveal"><span class="product-badge secondary" data-i18n="prod6_cat">Automotive Workshop Management</span><h3>BB AutoFix</h3><span class="product-status" data-i18n="prod6_status">Under Active Development</span><p data-i18n="prod6_desc">A specialized platform for automotive workshops covering customers, vehicles, repair orders, technicians, spare parts, inventory, billing, and service tracking.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ FLAGSHIP PROJECTS ═══════════ -->
+<section class="section-dark" id="projects">
+  <div class="section-inner">
+    <div class="text-center reveal">
+      <span class="section-label" data-i18n="projects_label">Flagship Projects</span>
+      <h2 class="section-title" data-i18n="projects_title">Solutions That Define Our Work</h2>
+    </div>
+    <div class="projects-grid" data-reveal-stagger>
+      <div class="glass-card project-card reveal"><div class="project-icon"><i class="fa-solid fa-cubes"></i></div><h3 data-i18n="proj1_title">BITEX</h3><p data-i18n="proj1_desc">BI Technology's proprietary AI-powered enterprise platform integrating 16 business modules into one scalable ecosystem.</p></div>
+      <div class="glass-card project-card reveal"><div class="project-icon"><i class="fa-solid fa-users-gear"></i></div><h3 data-i18n="proj2_title">SEER</h3><p data-i18n="proj2_desc">An intelligent CRM and business operations platform connecting sales, finance, projects, HR, and AI-driven insights.</p></div>
+      <div class="glass-card project-card reveal"><div class="project-icon"><i class="fa-solid fa-industry"></i></div><h3 data-i18n="proj3_title">Slaughterhouse Automation System</h3><p data-i18n="proj3_desc">BI Technology's first major automation project, developed for Madar Al Khair to digitize and improve critical slaughterhouse operations.</p></div>
+      <div class="glass-card project-card reveal"><div class="project-icon"><i class="fa-solid fa-camera"></i></div><h3 data-i18n="proj4_title">AI Camera Solutions</h3><p data-i18n="proj4_desc">Custom computer-vision solutions for intelligent monitoring, attendance, operational compliance, theft detection, and automated alerts.</p></div>
+      <div class="glass-card project-card reveal"><div class="project-icon"><i class="fa-solid fa-stethoscope"></i></div><h3 data-i18n="proj5_title">Smart Coordinator</h3><p data-i18n="proj5_desc">A smart healthcare and clinic coordination platform connecting doctors, managers, appointments, treatment plans, patients, communications, and operational insights.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ CLIENT IMPACT ═══════════ -->
+<section class="section-navy" id="impact">
+  <div class="section-inner">
+    <div class="text-center reveal">
+      <span class="section-label" data-i18n="impact_label">Client Impact</span>
+      <h2 class="section-title" data-i18n="impact_title">Measurable Results Across Selected Projects</h2>
+    </div>
+    <div class="impact-grid reveal">
+      <div class="glass-card-sm impact-card"><div class="impact-number">80%</div><div class="impact-label" data-i18n="imp1_label">Reduction in Operational Time</div></div>
+      <div class="glass-card-sm impact-card"><div class="impact-number">80%</div><div class="impact-label" data-i18n="imp2_label">Reduction in Manual Work</div></div>
+      <div class="glass-card-sm impact-card"><div class="impact-number">120%</div><div class="impact-label" data-i18n="imp3_label">Increase in Revenue</div></div>
+      <div class="glass-card-sm impact-card"><div class="impact-number">127%</div><div class="impact-label" data-i18n="imp4_label">Increase in Sales</div></div>
+      <div class="glass-card-sm impact-card"><div class="impact-number">200%+</div><div class="impact-label" data-i18n="imp5_label">Improvement in Customer Response Time</div></div>
+    </div>
+    <p class="impact-note" data-i18n="impact_note">Results vary by project and are based on selected client implementations.</p>
+  </div>
+</section>
+
+<!-- ═══════════ CHARTS ═══════════ -->
+<section class="section-dark" id="growth">
+  <div class="section-inner">
+    <div class="text-center reveal">
+      <span class="section-label" data-i18n="charts_label">Performance</span>
+      <h2 class="section-title" data-i18n="charts_title">Growth and Strategic Overview</h2>
+    </div>
+    <div class="charts-grid reveal">
+      <div class="glass-card chart-card">
+        <h3 data-i18n="chart1_title">Business Growth Index</h3>
+        <div class="chart-wrap"><canvas id="chartGrowth"></canvas></div>
+      </div>
+      <div class="glass-card chart-card">
+        <h3 data-i18n="chart2_title">Strategic Portfolio Focus</h3>
+        <div class="chart-wrap"><canvas id="chartPortfolio"></canvas></div>
+        <p class="chart-note" data-i18n="chart2_note">Portfolio distribution is a presentation-based overview of the company's strategic focus.</p>
+      </div>
+      <div class="glass-card chart-card">
+        <h3 data-i18n="chart3_title">Operational Presence — 3 Countries</h3>
+        <div class="chart-wrap"><canvas id="chartPresence"></canvas></div>
+        <p class="chart-note" data-i18n="chart3_note">This chart represents operational presence, not equal revenue or team distribution.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ TECHNOLOGY STACK ═══════════ -->
+<section class="section-navy" id="technology">
+  <div class="section-inner">
+    <div class="text-center reveal">
+      <span class="section-label" data-i18n="tech_label">Technology Stack</span>
+      <h2 class="section-title" data-i18n="tech_title">The Technologies We Work With</h2>
+    </div>
+    <div class="tech-grid reveal">
+      <div class="glass-card-sm tech-cat"><h4 data-i18n="tech_cat1">Frontend</h4><div class="tech-tags"><span class="tech-tag">React</span><span class="tech-tag">Next.js</span><span class="tech-tag">Vue.js</span><span class="tech-tag">Flutter</span><span class="tech-tag">React Native</span></div></div>
+      <div class="glass-card-sm tech-cat"><h4 data-i18n="tech_cat2">Backend</h4><div class="tech-tags"><span class="tech-tag">Node.js</span><span class="tech-tag">PHP</span><span class="tech-tag">Laravel</span><span class="tech-tag">Python</span><span class="tech-tag">Frappe</span></div></div>
+      <div class="glass-card-sm tech-cat"><h4 data-i18n="tech_cat3">Databases</h4><div class="tech-tags"><span class="tech-tag">MySQL</span><span class="tech-tag">PostgreSQL</span><span class="tech-tag">MongoDB</span><span class="tech-tag">Firebase</span></div></div>
+      <div class="glass-card-sm tech-cat"><h4 data-i18n="tech_cat4">Cloud &amp; Infrastructure</h4><div class="tech-tags"><span class="tech-tag">AWS</span><span class="tech-tag">Azure</span><span class="tech-tag">Docker</span><span class="tech-tag">Linux</span></div></div>
+      <div class="glass-card-sm tech-cat"><h4 data-i18n="tech_cat5">AI &amp; Intelligent Systems</h4><div class="tech-tags"><span class="tech-tag">Ollama</span><span class="tech-tag">OpenAI APIs</span><span class="tech-tag">Machine Learning</span><span class="tech-tag">Predictive Analytics</span><span class="tech-tag">Computer Vision</span><span class="tech-tag">NLP</span><span class="tech-tag">Intelligent Automation</span></div></div>
+    </div>
+    <p class="tech-statement" data-i18n="tech_statement">BI Technology builds custom AI solutions using multiple AI providers, APIs, frameworks, and deployment models according to each client's operational and security requirements.</p>
+  </div>
+</section>
+
+<!-- ═══════════ INDUSTRIES ═══════════ -->
+<section class="section-dark" id="industries">
+  <div class="section-inner">
+    <div class="text-center reveal">
+      <span class="section-label" data-i18n="industries_label">Industries</span>
+      <h2 class="section-title" data-i18n="industries_title">Industries We Serve</h2>
+    </div>
+    <div class="industries-grid reveal" data-reveal-stagger>
+      <div class="glass-card-sm industry-card reveal"><div class="industry-icon"><i class="fa-solid fa-landmark"></i></div><span data-i18n="ind1">Government and Public Sector</span></div>
+      <div class="glass-card-sm industry-card reveal"><div class="industry-icon"><i class="fa-solid fa-building-columns"></i></div><span data-i18n="ind2">Enterprise Operations</span></div>
+      <div class="glass-card-sm industry-card reveal"><div class="industry-icon"><i class="fa-solid fa-hospital"></i></div><span data-i18n="ind3">Healthcare and Clinics</span></div>
+      <div class="glass-card-sm industry-card reveal"><div class="industry-icon"><i class="fa-solid fa-graduation-cap"></i></div><span data-i18n="ind4">Education</span></div>
+      <div class="glass-card-sm industry-card reveal"><div class="industry-icon"><i class="fa-solid fa-hotel"></i></div><span data-i18n="ind5">Hospitality</span></div>
+      <div class="glass-card-sm industry-card reveal"><div class="industry-icon"><i class="fa-solid fa-store"></i></div><span data-i18n="ind6">Retail</span></div>
+      <div class="glass-card-sm industry-card reveal"><div class="industry-icon"><i class="fa-solid fa-car"></i></div><span data-i18n="ind7">Automotive</span></div>
+      <div class="glass-card-sm industry-card reveal"><div class="industry-icon"><i class="fa-solid fa-house"></i></div><span data-i18n="ind8">Real Estate</span></div>
+      <div class="glass-card-sm industry-card reveal"><div class="industry-icon"><i class="fa-solid fa-truck-fast"></i></div><span data-i18n="ind9">Logistics and Warehousing</span></div>
+      <div class="glass-card-sm industry-card reveal"><div class="industry-icon"><i class="fa-solid fa-wheat-awn"></i></div><span data-i18n="ind10">Food and Agriculture</span></div>
+      <div class="glass-card-sm industry-card reveal"><div class="industry-icon"><i class="fa-solid fa-briefcase"></i></div><span data-i18n="ind11">Professional Services</span></div>
+      <div class="glass-card-sm industry-card reveal"><div class="industry-icon"><i class="fa-solid fa-cart-shopping"></i></div><span data-i18n="ind12">E-commerce</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ LEADERSHIP ═══════════ -->
+<section class="section-navy" id="leadership">
+  <div class="section-inner">
+    <div class="text-center reveal">
+      <span class="section-label" data-i18n="leadership_label">Leadership</span>
+      <h2 class="section-title" data-i18n="leadership_title">Our Leadership Team</h2>
+    </div>
+    <div class="leadership-grid reveal">
+      <div class="glass-card leader-card">
+        <div class="leader-photo-wrap"><img src="assets/images/faisal.jpg" alt="Faisal Mohammed - Founder and COO" loading="lazy"></div>
+        <div class="leader-info">
+          <div class="leader-name" data-i18n="leader1_name">Faisal Mohammed</div>
+          <div class="leader-role" data-i18n="leader1_role">Founder and Chief Operating Officer — COO</div>
+          <p class="leader-bio" data-i18n="leader1_bio">Faisal Mohammed leads BI Technology's operational strategy, business development, client relationships, and organizational growth. His focus is building a Saudi technology company recognized for speed, transparency, quality, and measurable business value.</p>
+        </div>
+      </div>
+      <div class="glass-card leader-card">
+        <div class="leader-photo-wrap"><img src="assets/images/My Photo.png" alt="Mezanur Maruf - Co-Founder and CTO" loading="lazy"></div>
+        <div class="leader-info">
+          <div class="leader-name" data-i18n="leader2_name">Mezanur Maruf</div>
+          <div class="leader-role" data-i18n="leader2_role">Co-Founder and Chief Technology Officer — CTO</div>
+          <p class="leader-bio" data-i18n="leader2_bio">Mezanur Maruf leads BI Technology's technical strategy, software architecture, product engineering, and artificial intelligence development. He oversees the internal technology team and ensures that every solution is secure, scalable, and aligned with the client's operational requirements.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ FOUNDER MESSAGE ═══════════ -->
+<section class="section-dark" id="founder-message">
+  <div class="section-inner">
+    <div class="text-center reveal"><span class="section-label" data-i18n="founder_label">A Message from Our Founder</span></div>
+    <div class="founder-msg reveal">
+      <div class="founder-msg-img"><img src="assets/images/faisal.jpg" alt="Faisal Mohammed" loading="lazy"></div>
+      <div>
+        <p class="founder-msg-quote" data-i18n="founder_quote">We founded BI Technology with a clear ambition: to build a Saudi technology company capable of competing through quality, speed, transparency, and real business value. We do not simply deliver software. We study how organizations operate, identify their challenges, and build intelligent solutions that help them grow. Our goal is to contribute to Saudi Arabia's digital future and become a trusted technology partner for businesses and government organizations across the Kingdom.</p>
+        <div class="founder-msg-sig">
+          <strong data-i18n="founder_sig_name">Faisal Mohammed</strong>
+          <span data-i18n="founder_sig_title">Founder and COO, BI Technology</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ CLIENTS ═══════════ -->
+<section class="section-navy" id="clients">
+  <div class="section-inner">
+    <div class="text-center reveal">
+      <span class="section-label" data-i18n="clients_label">Trusted By</span>
+      <h2 class="section-title" data-i18n="clients_title">Selected Clients</h2>
+    </div>
+    <div class="carousel-wrap reveal">
+      <div class="carousel-track" id="clientsCarousel">
+        <div class="carousel-item"><img src="assets/images/clients/madar%20al%20khair.avif" alt="Madar Al Khair" loading="lazy" style="height:44px;width:auto"></div>
+        <div class="carousel-item"><img src="assets/images/clients/monshaat.avif" alt="Monshaat" loading="lazy" style="height:44px;width:auto"></div>
+        <div class="carousel-item"><img src="assets/images/clients/roaya.avif" alt="Roaya" loading="lazy" style="height:44px;width:auto"></div>
+        <div class="carousel-item"><img src="assets/images/clients/onestop.avif" alt="OneStop" loading="lazy" style="height:44px;width:auto"></div>
+        <div class="carousel-item"><img src="assets/images/clients/abdaoalmontaj.avif" alt="Abda Al Montaj" loading="lazy" style="height:44px;width:auto"></div>
+        <div class="carousel-item"><img src="assets/images/clients/alostool.avif" alt="Al Ostool" loading="lazy" style="height:44px;width:auto"></div>
+        <div class="carousel-item"><img src="assets/images/clients/ayal.avif" alt="Ayal" loading="lazy" style="height:44px;width:auto"></div>
+        <div class="carousel-item"><img src="assets/images/clients/bakkr.avif" alt="Bakkr" loading="lazy" style="height:44px;width:auto"></div>
+        <div class="carousel-item"><img src="assets/images/clients/blancn.avif" alt="Blancn" loading="lazy" style="height:44px;width:auto"></div>
+        <div class="carousel-item"><img src="assets/images/clients/doublethreecopy.avif" alt="Double Three Copy" loading="lazy" style="height:44px;width:auto"></div>
+        <div class="carousel-item"><img src="assets/images/clients/dr.avif" alt="DR" loading="lazy" style="height:44px;width:auto"></div>
+        <div class="carousel-item"><img src="assets/images/clients/moon.avif" alt="Moon" loading="lazy" style="height:44px;width:auto"></div>
+        <div class="carousel-item"><img src="assets/images/clients/mraghi.avif" alt="Mraghi" loading="lazy" style="height:44px;width:auto"></div>
+        <div class="carousel-item"><img src="assets/images/clients/sakkanypro.avif" alt="Sakkany Pro" loading="lazy" style="height:44px;width:auto"></div>
+        <div class="carousel-item"><img src="assets/images/clients/salemalkahtani.avif" alt="Salem Al Kahtani" loading="lazy" style="height:44px;width:auto"></div>
+        <div class="carousel-item"><img src="assets/images/clients/sbaik.avif" alt="SBaik" loading="lazy" style="height:44px;width:auto"></div>
+        <div class="carousel-item"><img src="assets/images/clients/thrio.avif" alt="Thrio" loading="lazy" style="height:44px;width:auto"></div>
+        <div class="carousel-item"><img src="assets/images/clients/zeristar.avif" alt="Zeristar" loading="lazy" style="height:44px;width:auto"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ PARTNERS ═══════════ -->
+<section class="section-dark" id="partners">
+  <div class="section-inner">
+    <div class="text-center reveal">
+      <span class="section-label" data-i18n="partners_label">Partners</span>
+      <h2 class="section-title" data-i18n="partners_title">Strategic Technology Partners</h2>
+      <p class="section-desc mx-auto" data-i18n="partners_desc">Strategic technology relationships that expand delivery capabilities and specialist expertise.</p>
+    </div>
+    <div class="partners-grid reveal" data-reveal-stagger>
+      <div class="glass-card partner-card reveal">
+        <img src="assets/images/clients/brain%20station%2023.jpg" alt="Brain Station 23" loading="lazy" style="height:48px;width:auto;margin:0 auto 12px">
+        <h4 data-i18n="partner1_name">Brain Station 23</h4>
+        <span class="partner-badge" data-i18n="partner1_badge">Formal Agreement</span>
+      </div>
+      <div class="glass-card partner-card reveal">
+        <img src="assets/images/clients/jouleslabs.avif" alt="JoulesLabs" loading="lazy" style="height:48px;width:auto;margin:0 auto 12px">
+        <h4 data-i18n="partner2_name">JoulesLabs</h4>
+        <span class="partner-badge" data-i18n="partner2_badge">Technology Partner</span>
+      </div>
+      <div class="glass-card partner-card reveal">
+        <img src="assets/images/clients/augmex.webp" alt="Augmex Technologies" loading="lazy" style="height:48px;width:auto;margin:0 auto 12px">
+        <h4 data-i18n="partner3_name">Augmex Technologies</h4>
+        <span class="partner-badge" data-i18n="partner3_badge">Formal Agreement</span>
+      </div>
+    </div>
+    <p class="partners-note" data-i18n="partners_note">Formal written agreements exist with Brain Station 23 and Augmex Technologies.</p>
+  </div>
+</section>
+
+<!-- ═══════════ LOCATIONS ═══════════ -->
+<section class="section-navy" id="locations">
+  <div class="section-inner">
+    <div class="text-center reveal">
+      <span class="section-label" data-i18n="locations_label">Locations</span>
+      <h2 class="section-title" data-i18n="locations_title">Our Operational Presence</h2>
+    </div>
+    <div class="locations-grid reveal" data-reveal-stagger>
+      <div class="glass-card location-card reveal">
+        <div class="location-flag"><i class="fa-solid fa-map-pin" style="color:var(--brand-primary)"></i></div>
+        <h4 data-i18n="loc1_country">Saudi Arabia</h4>
+        <div class="loc-sub" data-i18n="loc1_sub">Riyadh Headquarters</div>
+        <div class="location-details">
+          <span data-i18n="loc1_1">Physical office</span>
+          <span data-i18n="loc1_2">Primary operating market</span>
+          <span data-i18n="loc1_3">Service coverage across Saudi Arabia, including Jeddah and Dammam</span>
+        </div>
+      </div>
+      <div class="glass-card location-card reveal">
+        <div class="location-flag"><i class="fa-solid fa-map-pin" style="color:var(--brand-primary)"></i></div>
+        <h4 data-i18n="loc2_country">United Kingdom</h4>
+        <div class="loc-sub" data-i18n="loc2_sub">Active Operating Branch</div>
+        <div class="location-details">
+          <span data-i18n="loc2_1">Serving UK and European opportunities</span>
+        </div>
+      </div>
+      <div class="glass-card location-card reveal">
+        <div class="location-flag"><i class="fa-solid fa-map-pin" style="color:var(--brand-primary)"></i></div>
+        <h4 data-i18n="loc3_country">Afghanistan</h4>
+        <div class="loc-sub" data-i18n="loc3_sub">Operational Presence</div>
+        <div class="location-details">
+          <span data-i18n="loc3_1">Supporting regional business and distribution activities</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ VISION 2030 ═══════════ -->
+<section class="section-dark" id="vision2030">
+  <div class="section-inner">
+    <div class="text-center reveal">
+      <span class="section-label" data-i18n="vision_label">Vision 2030</span>
+      <h2 class="section-title" data-i18n="vision2030_title">Our Ambition for 2030</h2>
+    </div>
+    <p class="vision-content reveal" data-i18n="vision2030_p1">By 2030, BI Technology aims to become Saudi Arabia's number-one technology company—a trusted national, regional, and international leader in custom software, SaaS platforms, enterprise systems, and artificial intelligence solutions.</p>
+    <p class="vision-content reveal" data-i18n="vision2030_p2">The company's ambition is to support digital transformation across the Kingdom, work with government organizations, develop globally competitive Saudi technology products, create high-value technical employment, and contribute meaningfully to the objectives of Saudi Vision 2030.</p>
+    <div class="vision-goals reveal">
+      <div class="glass-card-sm vision-goal"><div class="vg-icon"><i class="fa-solid fa-trophy"></i></div><span data-i18n="vg1">Saudi Market Leadership</span></div>
+      <div class="glass-card-sm vision-goal"><div class="vg-icon"><i class="fa-solid fa-handshake"></i></div><span data-i18n="vg2">Government Technology Partnerships</span></div>
+      <div class="glass-card-sm vision-goal"><div class="vg-icon"><i class="fa-solid fa-rocket"></i></div><span data-i18n="vg3">Regional AI Expansion</span></div>
+      <div class="glass-card-sm vision-goal"><div class="vg-icon"><i class="fa-solid fa-globe"></i></div><span data-i18n="vg4">Global Saudi SaaS Products</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ CTA ═══════════ -->
+<section class="section-navy cta-section" id="cta">
+  <div class="section-inner">
+    <div class="reveal">
+      <h2 class="section-title text-center" data-i18n="cta_title">Let's Build the Next Intelligent Solution</h2>
+      <p class="section-desc mx-auto" data-i18n="cta_desc">Whether you need a custom enterprise system, an AI-powered platform, a SaaS product, a mobile application, or a complete digital transformation solution, BI Technology is ready to turn complex business requirements into scalable technology.</p>
+    </div>
+    <div class="btn-group reveal reveal-delay-1" style="justify-content:center">
+      <button class="btn btn-primary" data-modal-open data-i18n="cta_btn1">Start a Conversation</button>
+      <a href="#capabilities" class="btn btn-outline" data-i18n="cta_btn2">View Our Capabilities</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer class="footer" role="contentinfo">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <img src="assets/images/b-it-logo.png" alt="BI Technology Logo">
+      <p data-i18n="footer_desc">BI Technology is a Saudi technology company building custom software, AI-powered platforms, SaaS products, enterprise systems, and intelligent business automation.</p>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer_nav">Navigation</h4>
+      <a href="#home" data-i18n="nav_home">Home</a>
+      <a href="#story" data-i18n="nav_story">Our Story</a>
+      <a href="#services" data-i18n="nav_services">Services</a>
+      <a href="#products" data-i18n="nav_products">Products</a>
+      <a href="#projects" data-i18n="nav_projects">Projects</a>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer_locations">Locations</h4>
+      <span data-i18n="loc1_sub">Riyadh Headquarters</span>
+      <span data-i18n="loc2_sub">Active Operating Branch</span>
+      <span data-i18n="loc3_sub">Operational Presence</span>
+    </div>
+    <div class="footer-col">
+      <h4>&nbsp;</h4>
+      <a href="#technology" data-i18n="nav_technology">Technology</a>
+      <a href="#leadership" data-i18n="nav_leadership">Leadership</a>
+      <a href="#partners" data-i18n="nav_partners">Partners</a>
+      <a href="#vision2030" data-i18n="nav_vision">Vision 2030</a>
+      <button class="lang-switch" style="margin-top:8px">
+        <span class="lang-active">EN</span><span class="sep">|</span><span>العربية</span>
+      </button>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; <span id="copyrightYear">2026</span> <span data-i18n="footer_copyright">BI Technology. All rights reserved.</span></span>
+  </div>
+</footer>
+
+<!-- ═══════════ MODAL ═══════════ -->
+<div class="modal-overlay" id="contactModal" role="dialog" aria-modal="true" aria-label="Contact">
+  <div class="modal-box">
+    <p data-i18n="modal_text">Contact details can be added here.</p>
+    <button class="modal-close" onclick="closeModal()" data-i18n="modal_close">Close</button>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
